@@ -1,0 +1,3 @@
+||web.snapchat.com/messagingcoreservice.MessagingCoreService/UpdateContentMessage^
+||web.snapchat.com/graphene/web^
+||web.snapchat.com/web-blizzard/web/send^
